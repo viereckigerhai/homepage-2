@@ -1,0 +1,65 @@
+/* In index.html nach styles.css einbinden. */
+@font-face {
+  font-family: "Inter";
+  src: url("assets/fonts/inter-latin-variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Jost";
+  src: url("assets/fonts/jost-latin-variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --schrift-text: "Inter", Arial, Helvetica, sans-serif;
+  --schrift-titel: "Jost", Arial, Helvetica, sans-serif;
+}
+
+body {
+  font-family: var(--schrift-text);
+}
+
+h1,
+h2,
+h3,
+.wordmark,
+.evidence-major strong,
+.evidence-item strong,
+.field-marker span,
+.shared-outcome > p,
+.conversation-copy .lead {
+  font-family: var(--schrift-titel);
+}
+
+/* Die vorhandene Regel für diese hervorgehobenen Fragen nutzt !important. */
+.story-copy .story-question {
+  font-family: var(--schrift-titel) !important;
+}
+
+h1,
+h2,
+h3,
+.intro h2,
+.journey-heading h2 {
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.hero h1 {
+  letter-spacing: -0.03em;
+}
+
+.hero-intro,
+.intro-columns p,
+.intro-last,
+.field > p:last-child,
+.story-copy > p:not(.eyebrow, .story-question),
+.conversation-copy > p:not(.lead, .conversation-ending) {
+  font-size: clamp(1rem, 0.94rem + 0.27vw, 1.125rem);
+  line-height: 1.65;
+}
